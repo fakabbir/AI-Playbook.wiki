@@ -1,0 +1,22 @@
+Welcome to the AI-Playbook wiki!
+
+- Misc Grid Search
+- Preprocessing Workout
+- Logistic Regression Classifier
+- Naive Bayes
+- Support Vector Machines
+- Single Variable Regression
+- Multivariable Regression
+- Support Vector Regression
+- Decision Trees Classifier
+- Random Forest Classifier
+- Extremely Random Forest Regressor
+- K Means
+- Mean Shift Algorithm
+- Gaussian Mixture Models
+- Affinity Propagation Model
+- Clustering
+- Recommendation System
+- Confusion Matrix
+- Visual Library.py
+- data
